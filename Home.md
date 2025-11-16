@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [s3-bucket](/simon-downes/terraform-modules/wiki/s3‒bucket) | 0.1.0 |
+| [s3-bucket](/simon-downes/terraform-modules/wiki/s3‒bucket) | 0.1.1 |
 
 ## How to Use
 

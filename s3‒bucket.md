@@ -43,6 +43,7 @@ No modules.
 |------|-------------|------|---------|:--------:|
 | <a name="input_name"></a> [name](#input\_name) | (Required) Name of the bucket - will be prefixed with namespace | `string` | n/a | yes |
 | <a name="input_namespace"></a> [namespace](#input\_namespace) | (Required) Namespace of the bucket - will be prefixed to name | `string` | n/a | yes |
+| <a name="input_test"></a> [test](#input\_test) | n/a | `string` | n/a | yes |
 | <a name="input_attach_bucket_policy"></a> [attach\_bucket\_policy](#input\_attach\_bucket\_policy) | (Optional) Whether or not to attach the policy specified in the bucket\_policy variable | `bool` | `false` | no |
 | <a name="input_block_public_access"></a> [block\_public\_access](#input\_block\_public\_access) | (Optional) Whether to block all public access or not | `bool` | `true` | no |
 | <a name="input_bucket_policy"></a> [bucket\_policy](#input\_bucket\_policy) | (Optional) Bucket policy for access control | `string` | `""` | no |
@@ -62,6 +63,10 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `0.1.1` (2025-11-16)
+
+- :twisted_rightwards_arrows:**[PR #2](https://github.com/simon-downes/terraform-modules/pull/2)** - Release test
 
 ## `0.1.0` (2025-11-16)
 

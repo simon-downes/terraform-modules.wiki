@@ -11,6 +11,7 @@
         <li><a href="/simon-downes/terraform-modules/wiki/s3‒bucket#attributes">Attributes</a></li>
         <li><a href="/simon-downes/terraform-modules/wiki/s3‒bucket#changelog">Changelog</a>
           <ul>
+               <li><a href="/simon-downes/terraform-modules/wiki/s3‒bucket#011-2025-11-16">0.1.1 (2025-11-16)</a></li>
                <li><a href="/simon-downes/terraform-modules/wiki/s3‒bucket#010-2025-11-16">0.1.0 (2025-11-16)</a></li>
           </ul>
         </li>
