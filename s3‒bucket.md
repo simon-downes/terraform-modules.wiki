@@ -1,10 +1,8 @@
 # Usage
 
-To use this module in your Terraform, refer to the below module example:
-
 ```hcl
 module "s3_bucket" {
-  source = "git::https://github.com/simon-downes/terraform-modules.git?ref=s3-bucket/0.1.2"
+  source = "github.com/simon-downes/terraform-modules//s3-bucket?ref=s3-bucket/0.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -13,9 +11,11 @@ module "s3_bucket" {
 # Attributes
 
 <!-- BEGIN_TF_DOCS -->
-## Requirements
+## Providers
 
-No requirements.
+| Name | Version |
+|------|---------|
+| <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
 
 ## Resources
 
@@ -48,16 +48,6 @@ No requirements.
 
 # Changelog
 
-## `0.1.2` (2025-11-16)
-
-- :twisted_rightwards_arrows:**[PR #3](https://github.com/simon-downes/terraform-modules/pull/3)** - Fix workflow
-
-## `0.1.1` (2025-11-16)
-
-- :twisted_rightwards_arrows:**[PR #2](https://github.com/simon-downes/terraform-modules/pull/2)** - Release test
-
 ## `0.1.0` (2025-11-16)
 
-- :twisted_rightwards_arrows:**[PR #1](https://github.com/simon-downes/terraform-modules/pull/1)** - Add S3 bucket module
-- Workflow test
-- Workflow test
+- :twisted_rightwards_arrows:**[PR #4](https://github.com/simon-downes/terraform-modules/pull/4)** - Add s3-bucket module
